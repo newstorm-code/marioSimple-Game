@@ -21,8 +21,8 @@ function setGame() {
             document.getElementById("board").appendChild(title);
     }
 
-    setInterval(setMole , 1);
-    setInterval(setPlant, 1);
+    setInterval(setMole , 1000);
+    setInterval(setPlant, 1000);
 }
 
 function getRandomTile(){
